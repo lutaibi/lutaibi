@@ -10,7 +10,7 @@
 
 ### `$ whoami`
 
-I'm a second-year Computer Science student at King's College London. I like systems, patterns, and abstraction, and I'm curious about almost everything. I'm happiest when two fields that seem completely unrelated turn out to share the same idea.
+I'm a second-year Computer Science student at King's College London. I like systems and patterns, and I'm curious about almost everything. I like figuring out how something works, then tinkering with it. Right now I'm mostly into distributed systems and infrastructure
 
 - **Currently building:** an adaptive distributed media cache in Java
 - **Current modules:** Software Engineering Group Project (Python/Django), Internet Systems (networking), Practical Programming (C++, Scala), Foundations of Computing 2 (computational math, algorithms & complexity)
@@ -23,7 +23,7 @@ A Java caching engine with LRU and LFU eviction policies that share one `Evictio
 
 **Tech:** `Java` · `caching` · `data structures` · `benchmarking`
 
-**Next up:** an interactive visualiser, so you can watch each policy's hits and evictions as requests come in. After that, extending the cache across multiple nodes with consistent hashing.
+**Next up:** splitting the cache across nodes with consistent hashing, then caching chunks of media instead of whole items. After that, running the nodes as separate processes over HTTP, and a policy that switches between LRU and LFU as depending on traffic.
 
 ### `$ ls tech_stack/`
 
@@ -48,13 +48,13 @@ A Java caching engine with LRU and LFU eviction policies that share one `Evictio
 
 | | |
 |---|---|
-| **Reading** | Mostly philosophy at the moment. Currently reading *The Art of Living* by Sharon Lebell, her version of Epictetus. Plato's *Symposium* is next. |
+| **Reading** | It's mostly philosophy at the moment. I'm currently reading *The Art of Living* by Sharon Lebell, her version of Epictetus. I'm planning to read Plato's *Symposium* next. |
 | **Urbanism & geography** | I think a lot of problems trace back to how places are built, from mental health to how independently and safely people can get around. Also, I like maps. |
-| **Puzzles** | NYT Pips and the Mini daily. I've always loved Tetris, and three years ago a friend introduced me to TETR.IO, which I've played ever since. |
-| **Speed typing** | 144 WPM on [Monkeytype](https://monkeytype.com/profile/lanoosh)'s 15-second test and 134 WPM on the 30-second test, and a best of 130 WPM in a Nitro Type race. Aiming for 150. |
+| **Puzzles** | I really like NYT Pips and the Mini. I've always loved Tetris, and three years ago a friend introduced me to TETR.IO (competitive 1v1 tetris), which I've played ever since. |
+| **Speed typing** | 144 WPM on [Monkeytype](https://monkeytype.com/profile/lanoosh)'s 15-second test and 134 WPM on the 30-second test, and a best of 130 WPM in a Nitro Type race. I'm currently aiming for 150. |
 | **Basketball** | I enjoy playing, and arcade basketball is a favourite. |
-| **Writing** | About anything. Sometimes analytical, sometimes just playing with imagery, metaphor, and abstraction. |
-| **Art** | Drawing, both digital and traditional. |
+| **Writing** | I like playing with imagery and metaphor. It's like verbal stretching, and it helps me think in systems, which is fun. |
+| **Art** | I enjoy drawing, both digital and traditional. |
 
 ```
 // "The limits of my language mean the limits of my world."
